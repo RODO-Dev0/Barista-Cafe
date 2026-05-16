@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0D0906">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="description" content="Barista Cafe — Specialty café in Erbil, Kurdistan. Order online.">
-<title>Barista Cafe · Erbil</title>
+<meta name="description" content="Rwad Cafe — Specialty café in Tablo Mall, Erbil. Order online.">
+<title>Rwad Cafe · Erbil</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -125,7 +125,7 @@ header{
 .hero-eyebrow{
   display:inline-flex;align-items:center;gap:14px;
   font-size:.63rem;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);
-  margin-bottom:20px;opacity:0;animation:fadeUp .7s ease forwards .3s;
+  margin-bottom:20px;margin-top:-48px;opacity:0;animation:fadeUp .7s ease forwards .3s;
 }
 .hero-eyebrow::before,.hero-eyebrow::after{
   content:"";width:28px;height:1px;
@@ -828,6 +828,20 @@ footer{
 /* Lang switcher — no flip needed, stays same */
 
 
+
+/* QR scanner pulse ring */
+#qrScannerWrap::after{
+  content:'';position:absolute;inset:0;
+  border-radius:14px;
+  box-shadow:inset 0 0 0 2px rgba(200,168,110,.25);
+  animation:qrPulse 2s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes qrPulse{
+  0%,100%{box-shadow:inset 0 0 0 2px rgba(200,168,110,.25)}
+  50%{box-shadow:inset 0 0 0 3px rgba(200,168,110,.55)}
+}
+
 </style>
 </head>
 <body>
@@ -836,7 +850,7 @@ footer{
 
 <!-- ══════ HEADER ══════ -->
 <header role="banner">
-  <a class="logo" href="#" aria-label="Barista Cafe Home">
+  <a class="logo" href="#" aria-label="Rwad Cafe Home">
     <svg class="logo-img" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <ellipse cx="22" cy="22" rx="14" ry="18" fill="url(#bg)" transform="rotate(-15 22 22)"/>
   <path d="M22 8 Q28 16 28 22 Q28 30 22 36 Q16 30 16 22 Q16 16 22 8Z"
@@ -861,7 +875,7 @@ footer{
   </defs>
 </svg>
     <div class="logo-text">
-      <span class="logo-name">Barista Cafe</span>
+      <span class="logo-name">Rwad Cafe</span>
       <span class="logo-sub" data-i18n="erbil_sub">Erbil, Kurdistan</span>
     </div>
   </a>
@@ -894,7 +908,7 @@ footer{
     <div class="hero-eyebrow">
       <span data-i18n="est">Est. 2024</span><span aria-hidden="true">—</span><span data-i18n="erbil">Erbil, Kurdistan</span>
     </div>
-    <h1 class="hero-title">Barista<br><em>Cafe</em></h1>
+    <h1 class="hero-title">Rwad<br><em>Cafe</em></h1>
     <p class="hero-sub" data-i18n="hero_sub">Specialty Café</p>
     <p class="hero-tag" data-i18n="hero_tag">Where every cup tells a story</p>
     <div class="hero-acts">
@@ -1014,11 +1028,12 @@ footer{
   </defs>
 </svg>
       <div>
-        <div style="font-family:var(--ff-d);font-size:1.04rem;font-weight:600;color:var(--cream)">Barista Cafe</div>
+        <div style="font-family:var(--ff-d);font-size:1.04rem;font-weight:600;color:var(--cream)">Rwad Cafe</div>
         <div style="font-size:.52rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)" data-i18n="erbil_sub">Erbil, Kurdistan</div>
       </div>
     </div>
-    <p class="f-info" data-i18n="f_addr">📍 Two Side, Erbil, Kurdistan · 0750 398 9131</p>
+    <p class="f-info" data-i18n="f_addr">📍 Tablo Mall, Kirkuk Road, Erbil</p>
+    <p class="f-info"><a href="tel:+9647714444319" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(200,168,110,.3);padding-bottom:1px" aria-label="Call Rwad Cafe">📞 0771 444 4319</a></p>
   </div>
   <div class="f-right">
     <div class="soc-links">
@@ -1032,7 +1047,7 @@ footer{
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
       </button>
     </div>
-    <p class="f-copy">© 2024 Barista Cafe · All rights reserved.</p>
+    <p class="f-copy">© 2024 Rwad Cafe · All rights reserved.</p>
   </div>
 </footer>
 
@@ -1080,7 +1095,7 @@ footer{
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
     </button>
     <h2 data-i18n="opening_hrs">Opening Hours</h2>
-    <span class="modal-sub" data-i18n="tc_erbil">Barista Cafe · Erbil</span>
+    <span class="modal-sub" data-i18n="tc_erbil">Rwad Cafe · Erbil</span>
     <div class="hours-list" id="hoursList"></div>
   </div>
 </div>
@@ -1124,9 +1139,9 @@ footer{
    CONFIG
 ═══════════════════════════════════════════════════ */
 const CFG = {
-  formspree: 'https://formspree.io/f/xlgzwvew',
-  waNumber:  '9647503989131',
-  shopName:  'Barista Cafe'
+  formspree: 'https://formspree.io/f/xrejndlj',
+  waNumber:  '9647714444319',
+  shopName:  'Rwad Cafe'
 };
 
 /* ═══════════════════════════════════════════════════
@@ -1138,13 +1153,13 @@ const L = {
     hours_btn:'Opening Hours', scroll:'scroll', menu_label:'Our Offerings',
     menu_title:'The Menu', cat_all:'All', cat_hot:'Coffee Specialities', cat_cold:'Ice Coffee',
     cat_nc:'Hot Drinks & Tea', cat_food:'Shakes & Drinks', rev_title:'What People Say',
-    f_addr:'📍 Two Side, Erbil, Kurdistan · 0750 398 9131',
+    f_addr:'📍 Tablo Mall, Kirkuk Road, Erbil · 0771 444 4319',
     your_order:'Your Order', cart_empty:'Your order is empty',
     cart_empty_s:'Tap any item to add it here',
     total:'Total', place_order:'Place Order', clear_order:'Clear order',
     order_note_lbl:'Order Note (optional)',
     order_note_ph:'e.g. no sugar, extra cream, oat milk...',
-    opening_hrs:'Opening Hours', tc_erbil:'Barista Cafe · Erbil',
+    opening_hrs:'Opening Hours', open_24:'Open 24 hours', scan_table:'Scan Table QR', scan_sub:'Point camera at the QR code on your table', table_detected:'Table Detected', confirm_table:'Confirm Table', skip_scan:'Skip — enter manually', tc_erbil:'Rwad Cafe · Erbil',
     add_order:'Add to Order', est:'Est. 2024', erbil:'Erbil, Kurdistan',
     hero_sub:'Specialty Café', hero_tag:'Where every cup tells a story',
     today_b:'Today', sending:'Sending...', retry:'Tap to retry',
@@ -1161,13 +1176,13 @@ const L = {
     hours_btn:'ساعات العمل', scroll:'تمرير', menu_label:'عروضنا',
     menu_title:'القائمة', cat_all:'الكل', cat_hot:'تخصصات القهوة',
     cat_cold:'قهوة مثلجة', cat_nc:'مشروبات ساخنة', cat_food:'مشروبات',
-    rev_title:'ما يقوله الناس', f_addr:'📍 أربيل، إقليم كردستان، العراق',
+    rev_title:'ما يقوله الناس', f_addr:'📍 تابلو مول، طريق كركوك، أربيل · 0771 444 4319',
     your_order:'طلبك', cart_empty:'طلبك فارغ',
     cart_empty_s:'اضغط على أي عنصر لإضافته',
     total:'المجموع', place_order:'تأكيد الطلب', clear_order:'مسح الطلب',
     order_note_lbl:'ملاحظة (اختياري)',
     order_note_ph:'مثال: بدون سكر، كريمة إضافية...',
-    opening_hrs:'ساعات العمل', tc_erbil:'تووين كوفي · أربيل',
+    opening_hrs:'ساعات العمل', open_24:'مفتوح 24 ساعة', scan_table:'امسح رمز طاولتك', scan_sub:'وجّه الكاميرا نحو رمز QR على طاولتك', table_detected:'تم التعرف على الطاولة', confirm_table:'تأكيد الطاولة', skip_scan:'تخطي — أدخل يدوياً', tc_erbil:'روَاد كافيه · أربيل',
     add_order:'أضف للطلب', est:'تأسست ٢٠٢٤', erbil:'أربيل، كردستان',
     hero_sub:'مقهى متخصص', hero_tag:'حيث كل كوب يحكي قصة',
     today_b:'اليوم', sending:'جاري الإرسال...', retry:'اضغط للمحاولة',
@@ -1184,13 +1199,13 @@ const L = {
     hours_btn:'کاتی کردنەوە', scroll:'بەردەوامبە', menu_label:'پێشکەشکراوەکانمان',
     menu_title:'لیستی خواردن', cat_all:'هەمووی', cat_hot:'قاوەی تایبەتی',
     cat_cold:'ئایس قاوە', cat_nc:'خواردنەوەی گەرم', cat_food:'شێک و خواردنەوە',
-    rev_title:'نیازی خەڵک', f_addr:'📍 هەولێر، هەرێمی کوردستان، عێراق',
+    rev_title:'نیازی خەڵک', f_addr:'📍 تابلۆ مۆڵ، ڕێگای کەرکووک، هەولێر · 0771 444 4319',
     your_order:'فەرمایشتەکەت', cart_empty:'فەرمایشتەکەت بەتاڵە',
     cart_empty_s:'هەر شتێک بکە بۆ زیادکردن',
     total:'کۆی گشتی', place_order:'فەرمایش پشتڕاست بکە', clear_order:'لابردن',
     order_note_lbl:'تێبینی فەرمایش (ئارەزووی)',
     order_note_ph:'بۆ نموونە: بێ شەکر، کریمی زیادە...',
-    opening_hrs:'کاتی کردنەوە', tc_erbil:'تووین کۆفی · هەولێر',
+    opening_hrs:'کاتی کردنەوە', open_24:'٢٤ کاتژمێر کراوەیە', scan_table:'QR مێزەکەت بکوێلە', scan_sub:'کامێراکەت بەرەو QR کۆدی مێزەکەت بگێڕە', table_detected:'مێز دۆزرایەوە', confirm_table:'مێز پشتبگیرە', skip_scan:'تێپەڕبە — دەستی بنووسە', tc_erbil:'رواد کافێ · هەولێر',
     add_order:'زیادکردن بۆ فەرمایش', est:'داڕێژراوە ٢٠٢٤', erbil:'هەولێر، کوردستان',
     hero_sub:'مەیخانەی تایبەتی', hero_tag:'ئەوێ هەر جاڕ قسەی خۆی هەیە',
     today_b:'ئەمڕۆ', sending:'ناردن...', retry:'دووبارە هەوڵ بدە',
@@ -1348,10 +1363,10 @@ const MENU = {
 const MENU_FLAT = Object.values(MENU).flat();
 
 const HOURS = [
-  {day:0,o:'5:00 AM',c:'1:00 AM'},{day:1,o:'5:00 AM',c:'1:00 AM'},
-  {day:2,o:'5:00 AM',c:'1:00 AM'},{day:3,o:'5:00 AM',c:'1:00 AM'},
-  {day:4,o:'5:00 AM',c:'1:00 AM'},{day:5,o:'5:00 AM',c:'1:00 AM'},
-  {day:6,o:'5:00 AM',c:'1:00 AM'}
+  {day:0,o:'12:00 AM',c:'12:00 AM'},{day:1,o:'12:00 AM',c:'12:00 AM'},
+  {day:2,o:'12:00 AM',c:'12:00 AM'},{day:3,o:'12:00 AM',c:'12:00 AM'},
+  {day:4,o:'12:00 AM',c:'12:00 AM'},{day:5,o:'12:00 AM',c:'12:00 AM'},
+  {day:6,o:'12:00 AM',c:'12:00 AM'}
 ];
 
 const REVIEWS = [
@@ -1470,7 +1485,8 @@ function loadCart() {
 function setLang(l) {
   lang = l;
   const html = document.documentElement;
-  html.lang = l; html.dir = (l==='ar'||l==='ku') ? 'rtl' : 'ltr';
+  html.lang = l;
+  /* dir stays LTR always — cart and layout never move on lang switch */
   html.dataset.lang = l;
 
   document.querySelectorAll('.lang-btn').forEach(b => {
@@ -1490,9 +1506,11 @@ function setLang(l) {
   const on_ = $('orderNote');
   if(on_) on_.placeholder = L[l].order_note_ph || '';
 
+  /* Re-render menu/hours text only — do NOT touch cart state or drawer */
   renderMenu();
   renderHours();
-  renderCart();
+  /* Only re-render cart text if drawer is already open */
+  if($('cartDrawer').classList.contains('on')) renderCart();
   updateCardBadges();
 }
 
@@ -1844,7 +1862,7 @@ async function sendDiscord(message, color = 0xC8A86E) {
         description: message,
         color: color,
         timestamp: new Date().toISOString(),
-        footer: { text: 'Barista Cafe · Erbil Order System' }
+        footer: { text: 'Rwad Cafe · Erbil Order System' }
       }]
     })
   });
@@ -1857,7 +1875,7 @@ function pingDiscord(message, color) {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ embeds: [{ description: message, color: color,
-      footer: { text: 'Barista Cafe · Erbil Order System' } }] })
+      footer: { text: 'Rwad Cafe · Erbil Order System' } }] })
   }).catch(() => {});
 }
 
@@ -1865,6 +1883,9 @@ function pingDiscord(message, color) {
    CHECKOUT  (Discord + Formspree)
 ═══════════════════════════════════════════════════ */
 async function checkout() {
+  /* Require table number — if missing, open QR scanner first */
+  if(!tableNumber) { openQrModal(); return; }
+
   if(isSubmitting) return;
   if(cart.length === 0) { toast(L[lang].cart_empty, 't-error'); return; }
   if(!checkSpam()) return; /* spam / ban check */
@@ -1883,13 +1904,15 @@ async function checkout() {
 
   const body = [
     `☕ NEW ORDER — ${CFG.shopName}`,
+    `🪑 Table: ${tableNumber || 'N/A'}`,
+    divider,
     divider,
     ...lines,
     divider,
     `💰 TOTAL: ${grandTotal.toLocaleString()} IQD`,
     orderNote ? `\n📝 General note: ${orderNote}` : '',
     `\n🕒 ${new Date().toLocaleString('en-GB', {timeZone:'Asia/Baghdad'})}`,
-    `📱 Placed via Barista Cafe website`
+    `📱 Placed via Rwad Cafe website`
   ].filter(Boolean).join('\n');
 
   /* UI loading state */
@@ -1899,9 +1922,10 @@ async function checkout() {
   hideErr();
 
   try {
-    /* Send order directly to Discord webhook */
+    /* Build Discord message */
     const discordMsg = [
       `☕ **NEW ORDER — ${CFG.shopName}**`,
+      `🪑 **Table: ${tableNumber || 'N/A'}**`,
       '```',
       ...cart.map(item => {
         const n = item.name.en;
@@ -1913,9 +1937,30 @@ async function checkout() {
       orderNote ? `📝 Note: ${orderNote}` : '',
       `🕒 ${new Date().toLocaleString('en-GB', {timeZone:'Asia/Baghdad'})}`,
     ].filter(Boolean).join('\n');
-    await sendDiscord(discordMsg, 0xC8A86E);
+
+    /* Send to Discord + Formspree in parallel; either succeeding = order accepted */
+    const formspreeBody = JSON.stringify({
+      email: 'order@rwadcafe.iq',
+      message: discordMsg.replace(/[`*]/g, ''),
+      _subject: `☕ New Order — ${CFG.shopName} (${grandTotal.toLocaleString()} IQD)`,
+    });
+
+    const [dcResult, fsResult] = await Promise.allSettled([
+      sendDiscord(discordMsg, 0xC8A86E),
+      fetch(CFG.formspree, {
+        method:'POST',
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body: formspreeBody
+      })
+    ]);
+
+    /* Fail only if BOTH failed */
+    const dcOk = dcResult.status === 'fulfilled';
+    const fsOk = fsResult.status === 'fulfilled' && fsResult.value?.ok;
+    if(!dcOk && !fsOk) throw new Error(L[lang].err_network);
 
     /* ── SUCCESS ── */
+    tableNumber = null; /* reset for next order */
     cart = [];
     saveCart();
     updateBadge();
@@ -1969,7 +2014,7 @@ function renderHours() {
           ${L[lang].days[h.day]}
           ${isToday ? `<span class="today-badge">${L[lang].today_b}</span>` : ''}
         </span>
-        <span class="hrs-time">${h.o} – ${h.c}</span>
+        <span class="hrs-time">${h.o === '12:00 AM' && h.c === '12:00 AM' ? (L[lang].open_24 || 'Open 24 hours') : h.o + ' – ' + h.c}</span>
       </div>`;
   }).join('');
 }
@@ -2267,6 +2312,127 @@ if(pgNextBtn) {
   });
 }
 
+
+/* ═══════════════════════════════════════════════════
+   QR TABLE SCANNER
+═══════════════════════════════════════════════════ */
+let tableNumber = null;        /* set after QR scan or manual entry */
+let qrStream     = null;       /* active camera stream */
+let qrAnimFrame  = null;       /* requestAnimationFrame handle */
+let jsQRLoaded   = false;
+
+/* Load jsQR on demand */
+function loadJsQR() {
+  return new Promise((res, rej) => {
+    if(window.jsQR) { res(); return; }
+    const s = document.createElement('script');
+    s.src = 'https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js';
+    s.onload = () => { jsQRLoaded = true; res(); };
+    s.onerror = () => rej(new Error('QR library failed to load'));
+    document.head.appendChild(s);
+  });
+}
+
+function openQrModal() {
+  $('qrModal').classList.add('on');
+  $('qrTableResult').style.display = 'none';
+  $('qrConfirmBtn').style.display  = 'none';
+  $('qrManualWrap').style.display  = 'none';
+  $('qrTableNum').textContent = '—';
+  $('qrStatus').textContent = L[lang].loading || 'Starting camera…';
+  tableNumber = null;
+  startQrCamera();
+}
+
+function closeQrModal() {
+  $('qrModal').classList.remove('on');
+  stopQrCamera();
+}
+
+async function startQrCamera() {
+  try {
+    await loadJsQR();
+    const stream = await navigator.mediaDevices.getUserMedia({
+      video: { facingMode: 'environment', width:{ideal:640}, height:{ideal:640} }
+    });
+    qrStream = stream;
+    const video = $('qrVideo');
+    video.srcObject = stream;
+    video.play();
+    $('qrStatus').textContent = L[lang].scan_sub || 'Point camera at the QR code on your table';
+    scanFrame(video);
+  } catch(err) {
+    let msg = 'Camera access denied.';
+    if(err.name === 'NotAllowedError')  msg = 'Camera permission denied. Please allow camera access.';
+    if(err.name === 'NotFoundError')    msg = 'No camera found on this device.';
+    $('qrStatus').textContent = msg;
+    showManualEntry();
+  }
+}
+
+function scanFrame(video) {
+  if(!video.videoWidth) { qrAnimFrame = requestAnimationFrame(() => scanFrame(video)); return; }
+  const canvas = document.createElement('canvas');
+  canvas.width  = video.videoWidth;
+  canvas.height = video.videoHeight;
+  const ctx = canvas.getContext('2d');
+  ctx.drawImage(video, 0, 0);
+  const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+  const code = window.jsQR(imgData.data, imgData.width, imgData.height, { inversionAttempts:'dontInvert' });
+
+  if(code) {
+    /* Try to extract table number from QR data */
+    /* Supports formats: "TABLE:5", "Table 5", "T5", "5", or any string with a number */
+    const raw = code.data.trim();
+    const match = raw.match(/(?:table[:\s#-]*)?(\d+)/i);
+    if(match) {
+      const tNum = match[1];
+      tableNumber = tNum;
+      $('qrTableNum').textContent = `Table ${tNum}`;
+      $('qrTableResult').style.display = 'block';
+      $('qrConfirmBtn').style.display  = 'block';
+      $('qrStatus').textContent = '✓ QR code detected!';
+      stopQrCamera();
+      return;
+    }
+  }
+  qrAnimFrame = requestAnimationFrame(() => scanFrame(video));
+}
+
+function stopQrCamera() {
+  if(qrStream) { qrStream.getTracks().forEach(t => t.stop()); qrStream = null; }
+  if(qrAnimFrame) { cancelAnimationFrame(qrAnimFrame); qrAnimFrame = null; }
+}
+
+function showManualEntry() {
+  $('qrManualWrap').style.display = 'block';
+  stopQrCamera();
+}
+
+function confirmTable(num) {
+  tableNumber = String(num).trim();
+  closeQrModal();
+  /* Proceed to checkout with table number */
+  checkout();
+}
+
+/* Button wiring for QR modal */
+document.addEventListener('DOMContentLoaded', () => {
+  $('qrClose').addEventListener('click', closeQrModal);
+  $('qrConfirmBtn').addEventListener('click', () => confirmTable(tableNumber));
+  $('qrSkipBtn').addEventListener('click', showManualEntry);
+  $('qrManualConfirm').addEventListener('click', () => {
+    const v = $('qrManualInput').value.trim();
+    if(!v || isNaN(v) || Number(v) < 1) { $('qrStatus').textContent = 'Please enter a valid table number.'; return; }
+    confirmTable(v);
+  });
+  $('qrManualInput').addEventListener('keydown', e => {
+    if(e.key === 'Enter') $('qrManualConfirm').click();
+  });
+  /* Close on overlay click */
+  $('qrModal').addEventListener('click', e => { if(e.target === $('qrModal')) closeQrModal(); });
+});
+
 /* ═══════════════════════════════════════════════════
    INIT
 ═══════════════════════════════════════════════════ */
@@ -2287,5 +2453,41 @@ if(on_) on_.placeholder = L[lang].order_note_ph || '';
 setTimeout(setupReveal, 300);
 initPagination();
 </script>
+
+<!-- ══════ QR TABLE SCANNER MODAL ══════ -->
+<div class="modal-ov" id="qrModal" role="dialog" aria-label="Scan table QR code" aria-modal="true">
+  <div class="modal-box" style="max-width:340px;text-align:center">
+    <button class="x-btn" id="qrClose" style="position:absolute;top:18px;right:18px" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <h2 data-i18n="scan_table" style="margin-bottom:6px">Scan Table QR</h2>
+    <p style="font-size:.75rem;color:var(--muted);margin-bottom:18px" data-i18n="scan_sub">Point camera at the QR code on your table</p>
+    <div id="qrScannerWrap" style="position:relative;width:100%;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:1/1;margin-bottom:14px">
+      <video id="qrVideo" style="width:100%;height:100%;object-fit:cover;display:block" playsinline muted autoplay></video>
+      <!-- Scanner overlay crosshair -->
+      <div style="position:absolute;inset:0;pointer-events:none">
+        <svg viewBox="0 0 200 200" style="width:100%;height:100%;opacity:.7">
+          <path d="M40,20 L20,20 L20,40" fill="none" stroke="#C8A86E" stroke-width="4" stroke-linecap="round"/>
+          <path d="M160,20 L180,20 L180,40" fill="none" stroke="#C8A86E" stroke-width="4" stroke-linecap="round"/>
+          <path d="M20,160 L20,180 L40,180" fill="none" stroke="#C8A86E" stroke-width="4" stroke-linecap="round"/>
+          <path d="M180,160 L180,180 L160,180" fill="none" stroke="#C8A86E" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+    <div id="qrTableResult" style="display:none;padding:12px 18px;background:rgba(200,168,110,.1);border:1px solid rgba(200,168,110,.3);border-radius:10px;margin-bottom:14px">
+      <span style="font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)" data-i18n="table_detected">Table Detected</span>
+      <div style="font-size:1.5rem;font-weight:700;color:var(--cream);margin-top:4px" id="qrTableNum">—</div>
+    </div>
+    <p id="qrStatus" style="font-size:.73rem;color:var(--muted);min-height:1.4em"></p>
+    <button class="btn-gold" id="qrConfirmBtn" style="width:100%;margin-top:12px;display:none" data-i18n="confirm_table">Confirm Table</button>
+    <button class="btn-clear" id="qrSkipBtn" style="width:100%;margin-top:8px" data-i18n="skip_scan">Skip (enter manually)</button>
+    <div id="qrManualWrap" style="display:none;margin-top:14px">
+      <input id="qrManualInput" type="number" min="1" max="99" placeholder="Table number"
+        style="width:100%;background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:10px;padding:11px 14px;color:var(--cream);font-size:1rem;text-align:center;outline:none">
+      <button class="btn-gold" id="qrManualConfirm" style="width:100%;margin-top:10px" data-i18n="confirm_table">Confirm Table</button>
+    </div>
+  </div>
+</div>
+
 </body>
 </html>
